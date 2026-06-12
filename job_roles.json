@@ -1,0 +1,6 @@
+{
+    "data analyist":["SQL", "Tableau", "Python", "R", "Excel"], 
+    "software engineer":["Python","Java","Git","Algorithms"],
+    "product manager": ["Roadmapping", "Wireframing", "Figma", "Leadership"],
+    "frontend engineer": ["Javascript", "Figma"]
+}
